@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BNIF | বাংলাদেশ ন্যাশনাল ইত্তিহাদ ফ্রন্ট</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@300;500;700&family=MuseoModerno:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS Variables based on BNIF Logo Colors */
+        :root {
+            --navy: #0d1b3e; /* Navy Blue from Logo */
+            --gold: #f3d051; /* Golden Yellow from Logo */
+            --white: #ffffff;
+            --light-gray: #f8f9fa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Anek Bangla', sans-serif;
+            line-height: 1.6;
+            color: var(--navy);
+            background-color: var(--white);
+        }
+
+        h1, h2, h3, .logo-text, .english-text {
+            font-family: 'MuseoModerno', sans-serif;
+        }
+
+        /* Navbar */
+        header {
+            background-color: var(--navy);
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-text {
+            color: var(--gold);
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .btn-join {
+            background-color: var(--gold);
+            color: var(--navy);
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: 'Anek Bangla', sans-serif;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(13, 27, 62, 0.85), rgba(13, 27, 62, 0.85)), url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1500&q=80'); /* Placeholder Background */
+            background-size: cover;
+            background-position: center;
+            height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            max-width: 800px;
+            margin-bottom: 30px;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn-primary {
+            background-color: var(--gold);
+            color: var(--navy);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 5px;
+        }
+
+        .btn-secondary {
+            border: 2px solid var(--gold);
+            color: var(--gold);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 5px;
+        }
+
+        /* Symbol Section */
+        .symbol-box {
+            padding: 80px 10%;
+            text-align: center;
+            background-color: var(--light-gray);
+        }
+
+        .key-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+            color: var(--gold);
+        }
+
+        .symbol-box h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        /* Responsible Wing Section */
+        .responsible-wing {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .search-container {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        select, button.search-btn {
+            padding: 12px 20px;
+            font-size: 16px;
+            font-family: 'Anek Bangla';
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .search-btn {
+            background-color: var(--navy);
+            color: var(--white);
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Transparency Board */
+        .transparency-board {
+            background-color: var(--navy);
+            color: var(--white);
+            padding: 60px 10%;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-family: 'MuseoModerno';
+            color: var(--gold);
+            font-size: 2.5rem;
+        }
+
+        footer {
+            background-color: #050b1a;
+            color: #888;
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="bnif_logo.png" class="logo">
+                <span class="logo-text">BNIF Digital</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="home.html">মূল পাতা</a></li>
+                <li><a href="constitution.html">গঠনতন্ত্র</a></li>
+                <li><a href="vision.html">আমাদের দর্শন</a></li>
+                <li><a href="responsible_wing.html">দায়িত্বশীল উইং</a></li>
+                <li><a href="wings.html">বিভাগ ও সেল</a></li>
+                <li><a href="transparency.html">স্বচ্ছতা ও অডিট</a></li>
+                <li><a href="activity.html">কর্মতৎপরতা</a></li>
+            </ul>
+            <button class="btn-join">সদস্য হোন</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>আধিপত্যবাদের অবসান, ইনসাফের জয়গান</h1>
+        <p>আল্লাহর সার্বভৌমত্ব, জনগণের পরামর্শ এবং মেধা ও সততার শাসন।</p>
+        <div class="hero-btns">
+            <a href="#" class="btn-primary">আমাদের লক্ষ্য</a>
+            <a href="#" class="btn-secondary">ইশতেহার পড়ুন</a>
+        </div>
+    </section>
+
+    <section class="symbol-box">
+        <div class="key-icon">🔑</div>
+        <h2>আমাদের মার্কা: চাবি</h2>
+        <p>এটি শোষণের তালা ভাঙার এবং জনগণের রুদ্ধ অধিকার ফিরিয়ে দেওয়ার চাবিকাঠি।</p>
+    </section>
+
+    <section class="responsible-wing">
+        <h2>আপনার এলাকার দায়িত্বশীলকে খুঁজুন</h2>
+        <p>বিভাগ, জেলা ও উপজেলা অনুযায়ী দায়িত্বশীলদের পরিচিতি ও সম্পদের হিসাব দেখুন।</p>
+        <div class="search-container">
+            <select id="div-select">
+                <option value="">বিভাগ নির্বাচন করুন</option>
+                <option value="চট্টগ্রাম">চট্টগ্রাম</option>
+                <option value="ঢাকা">ঢাকা</option>
+                <option value="রাজশাহী">রাজশাহী</option>
+            </select>
+            <select id="dist-select">
+                <option value="">জেলা নির্বাচন করুন</option>
+            </select>
+            <button class="search-btn" onclick="findLeader()">খুঁজুন</button>
+        </div>
+    </section>
+
+    <section class="transparency-board">
+        <div class="stat-item">
+            <h3>৳ ১৫,৫০,০০০</h3>
+            <p>দলের বর্তমান ফান্ড</p>
+        </div>
+        <div class="stat-item">
+            <h3>৮৫,০০০+</h3>
+            <p>নিবন্ধিত সদস্য</p>
+        </div>
+        <div class="stat-item">
+            <h3>১০০%</h3>
+            <p>স্বচ্ছতা অডিট</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© ২০২৬ বাংলাদেশ ন্যাশনাল ইত্তিহাদ ফ্রন্ট (BNIF) | Ittihad Front Digital</p>
+    </footer>
+
+    <script>
+        // Placeholder function for leader search
+        function findLeader() {
+            const div = document.getElementById('div-select').value;
+            if(!div) {
+                alert("অনুগ্রহ করে একটি বিভাগ নির্বাচন করুন।");
+                return;
+            }
+            alert(div + " বিভাগের দায়িত্বশীলদের ডাটাবেজ লোড হচ্ছে...");
+        }
+
+        // Transparency counter animation (Optional)
+        console.log("BNIF Digital Platform Initialized...");
+    </script>
+
+</body>
+</html>

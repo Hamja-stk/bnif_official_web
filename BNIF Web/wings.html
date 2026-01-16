@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বিভাগ ও সেল | BNIF Digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@300;500;700&family=MuseoModerno:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0d1b3e;
+            --gold: #f3d051;
+            --white: #ffffff;
+            --bg-gray: #f4f6f9;
+        }
+
+        body {
+            font-family: 'Anek Bangla', sans-serif;
+            margin: 0;
+            background-color: var(--bg-gray);
+            color: var(--navy);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--navy);
+            padding: 60px 5%;
+            text-align: center;
+            color: var(--gold);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .wings-intro {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .wings-intro h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .wings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .wing-card {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-bottom: 4px solid transparent;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .wing-card:hover {
+            transform: translateY(-5px);
+            border-bottom: 4px solid var(--gold);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .wing-icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .wing-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--navy);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .wing-card p {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .task-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .task-list li {
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .task-list li::before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: bold;
+        }
+
+        .wing-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--navy);
+            color: var(--gold);
+            padding: 3px 10px;
+            border-radius: 5px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #888;
+            font-size: 14px;
+        }
+		/* Navbar */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 style="font-family: 'MuseoModerno';">BNIF SPECIALIZED WINGS</h1>
+    <p>বিশেষায়িত সেলসমূহের মাধ্যমে রাষ্ট্র সংস্কার ও সাংগঠনিক গতিশীলতা</p>
+	<ul class="nav-links">
+                <li><a href="home.html">মূল পাতা</a></li>
+                <li><a href="constitution.html">গঠনতন্ত্র</a></li>
+                <li><a href="vision.html">আমাদের দর্শন</a></li>
+                <li><a href="responsible_wing.html">দায়িত্বশীল উইং</a></li>
+                <li><a href="wings.html">বিভাগ ও সেল</a></li>
+                <li><a href="transparency.html">স্বচ্ছতা ও অডিট</a></li>
+                <li><a href="activity.html">কর্মতৎপরতা</a></li>
+            </ul>
+</header>
+
+<div class="container">
+    <div class="wings-intro">
+        <h2>আমাদের কাজের ক্ষেত্রসমূহ</h2>
+        <p>BNIF কেবল একটি দল নয়, এটি একটি সমন্বিত নেটওয়ার্ক যা বিভিন্ন বিশেষজ্ঞ সেলের মাধ্যমে পরিচালিত হয়।</p>
+    </div>
+
+    <div class="wings-grid">
+        <div class="wing-card">
+            <span class="wing-badge">নীতি নির্ধারণ</span>
+            <span class="wing-icon">🏛️</span>
+            <h3>মজলিস-উশ-শূরা</h3>
+            <p>দলের সর্বোচ্চ নীতিনির্ধারণী বডি। এখানে সকল সিদ্ধান্ত পরামর্শের ভিত্তিতে গ্রহণ করা হয়।</p>
+            <ul class="task-list">
+                <li>জাতীয় ও আন্তর্জাতিক পলিসি তৈরি।</li>
+                <li>নেতৃত্বের মানদণ্ড তদারকি।</li>
+                <li>উচ্চতর সংস্কার পরিকল্পনা।</li>
+            </ul>
+        </div>
+
+        <div class="wing-card">
+            <span class="wing-badge">তদারকি</span>
+            <span class="wing-icon">🛡️</span>
+            <h3>অ্যান্টি-করাপশন উইং</h3>
+            <p>দলের ভেতরে এবং বাইরে দুর্নীতি দমনে নিজস্ব মনিটরিং ও ইনভেস্টিগেশন ব্যবস্থা।</p>
+            <ul class="task-list">
+                <li>ঘুষ ও সিন্ডিকেট বিরোধী তথ্য সংগ্রহ।</li>
+                <li>দায়িত্বশীলদের আমলনামা যাচাই।</li>
+                <li>শাস্তিমূলক ব্যবস্থা গ্রহণ।</li>
+            </ul>
+        </div>
+
+        <div class="wing-card">
+            <span class="wing-badge">নেতৃত্ব তৈরি</span>
+            <span class="wing-icon">🎓</span>
+            <h3>মেধা যাচাই সেল</h3>
+            <p>নেতৃত্বের পদে আসার জন্য নির্দিষ্ট পরীক্ষা ও ট্র্যাক রেকর্ড যাচাইয়ের দায়িত্ব পালন করে।</p>
+            <ul class="task-list">
+                <li>রাজনৈতিক ও নৈতিক প্রশিক্ষণ পরিচালনা।</li>
+                <li>মেধাভিত্তিক স্কিল অ্যাসেসমেন্ট।</li>
+                <li>নতুন সদস্য ওরিয়েন্টেশন।</li>
+            </ul>
+        </div>
+
+        <div class="wing-card">
+            <span class="wing-badge">প্রযুক্তি</span>
+            <span class="wing-icon">💻</span>
+            <h3>আইটি ও ডাটা উইং</h3>
+            <p>BNIF Digital-এর মাধ্যমে সিন্ডিকেট ট্র্যাকিং এবং ডিজিটাল সুশাসনের ফ্রেমওয়ার্ক তৈরি করে।</p>
+            <ul class="task-list">
+                <li>ব্লকচেইন ভিত্তিক স্বচ্ছতা মডেল।</li>
+                <li>সদস্য পোর্টাল ও অ্যাপ ব্যবস্থাপনা।</li>
+                <li>সাইবার সুরক্ষা নিশ্চিতকরণ।</li>
+            </ul>
+        </div>
+
+        <div class="wing-card">
+            <span class="wing-badge">আইন</span>
+            <span class="wing-icon">⚖️</span>
+            <h3>লিগ্যাল উইং</h3>
+            <p>চাঁদাবাজি ও আধিপত্যবাদের শিকার সাধারণ মানুষের জন্য আইনি লড়াই পরিচালনা করে।</p>
+            <ul class="task-list">
+                <li>বিনা মূল্যে আইনি সহায়তা।</li>
+                <li>মানবাধিকার লংঘন প্রতিরোধ।</li>
+                <li>আইনি সংস্কার প্রস্তাবনা তৈরি।</li>
+            </ul>
+        </div>
+
+        <div class="wing-card">
+            <span class="wing-badge">অর্থনীতি</span>
+            <span class="wing-icon">💰</span>
+            <h3>ইকোনমিক উইং</h3>
+            <p>সুদ ও ঘুষমুক্ত ইনক্লুসিভ অর্থনৈতিক মডেল তৈরি এবং বাস্তবায়নে কাজ করে।</p>
+            <ul class="task-list">
+                <li>সুদমুক্ত ব্যাংকিং ফ্রেমওয়ার্ক।</li>
+                <li>কর্জ-এ-হাসানা তহবিল ব্যবস্থাপনা।</li>
+                <li>উদ্যোক্তা উন্নয়ন প্রকল্প।</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © ২০২৬ বাংলাদেশ ন্যাশনাল ইত্তিহাদ ফ্রন্ট (BNIF) | Ittihad Front Digital
+</footer>
+
+</body>
+</html>

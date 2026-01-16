@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>কর্মতৎপরতা | BNIF Digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@300;500;700&family=MuseoModerno:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0d1b3e;
+            --gold: #f3d051;
+            --white: #ffffff;
+            --gray: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Anek Bangla', sans-serif;
+            margin: 0;
+            background-color: var(--gray);
+            color: var(--navy);
+        }
+
+        header {
+            background: var(--navy);
+            padding: 50px 5%;
+            text-align: center;
+            color: var(--gold);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Timeline/Activity Card */
+        .activity-card {
+            background: var(--white);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-left: 6px solid var(--gold);
+            transition: 0.3s;
+        }
+
+        .activity-card:hover {
+            transform: scale(1.01);
+        }
+
+        .activity-img {
+            width: 100%;
+            height: 300px;
+            background-color: #ddd;
+            object-fit: cover;
+        }
+
+        .activity-content {
+            padding: 25px;
+        }
+
+        .date-tag {
+            background: var(--navy);
+            color: var(--gold);
+            padding: 5px 12px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .activity-content h3 {
+            margin: 10px 0;
+            font-size: 1.5rem;
+        }
+
+        .activity-content p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .activity-footer {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .location {
+            font-size: 14px;
+            color: #888;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .category-badge {
+            font-size: 12px;
+            text-transform: uppercase;
+            font-weight: bold;
+            color: var(--navy);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #888;
+        }
+		/* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 style="font-family: 'MuseoModerno';">ACTIVITIES & UPDATES</h1>
+    <p>মাঠ পর্যায়ে বিএনআইএফ-এর চলমান কার্যক্রম</p>
+	<ul class="nav-links">
+                <li><a href="home.html">মূল পাতা</a></li>
+                <li><a href="constitution.html">গঠনতন্ত্র</a></li>
+                <li><a href="vision.html">আমাদের দর্শন</a></li>
+                <li><a href="responsible_wing.html">দায়িত্বশীল উইং</a></li>
+                <li><a href="wings.html">বিভাগ ও সেল</a></li>
+                <li><a href="transparency.html">স্বচ্ছতা ও অডিট</a></li>
+                <li><a href="activity.html">কর্মতৎপরতা</a></li>
+            </ul>
+</header>
+
+<div class="container">
+
+    <div class="activity-card">
+        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1000&q=80" alt="Market Monitor" class="activity-img">
+        <div class="activity-content">
+            <span class="date-tag">১৪ জানুয়ারি, ২০২৬</span>
+            <h3>বাজার সিন্ডিকেট পর্যবেক্ষণে বিশেষ টাস্কফোর্স</h3>
+            <p>গঠনতন্ত্রের ৮.১ ধারা অনুযায়ী, সীতাকুণ্ডের স্থানীয় বাজারগুলোতে দ্রব্যমূল্য নিয়ন্ত্রণে বিএনআইএফ-এর বিশেষ টাস্কফোর্স পর্যবেক্ষণ চালিয়েছে। পাইকারি ও খুচরা মূল্যের ব্যবধান কমিয়ে আনতে ব্যবসায়ীদের সাথে আলোচনা এবং স্থানীয় প্রশাসনকে অবহিত করা হয়েছে।</p>
+            <div class="activity-footer">
+                <span class="location">📍 সীতাকুণ্ড, চট্টগ্রাম</span>
+                <span class="category-badge">অর্থনৈতিক সংস্কার</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="activity-card">
+        <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1000&q=80" alt="Digital Training" class="activity-img">
+        <div class="activity-content">
+            <span class="date-tag">১০ জানুয়ারি, ২০২৬</span>
+            <h3>তরুণ সদস্যদের জন্য ডিজিটাল ওরিয়েন্টেশন কোর্স সম্পন্ন</h3>
+            <p>Ittihad Front Digital-এর অধীনে নতুন সদস্যদের জন্য তিন দিনব্যাপী রাজনৈতিক নৈতিকতা এবং ডিজিটাল সুশাসন বিষয়ক প্রশিক্ষণ কর্মশালা অনলাইনে অনুষ্ঠিত হয়েছে। এতে দেশের বিভিন্ন প্রান্ত থেকে পাঁচ শতাধিক তরুণ অংশগ্রহণ করেন।</p>
+            <div class="activity-footer">
+                <span class="location">📍 অনলাইন (BNIF Digital)</span>
+                <span class="category-badge">প্রশিক্ষণ ও মেধা যাচাই</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="activity-card">
+        <div class="activity-content">
+            <span class="date-tag">০৫ জানুয়ারি, ২০২৬</span>
+            <h3>শীতবস্ত্র বিতরণ ও মানবিক সহায়তা কর্মসূচি</h3>
+            <p>উত্তরবঙ্গের শীতার্ত মানুষের মাঝে ইনসাফ-ভিত্তিক মানবিক রাষ্ট্র গড়ার অঙ্গীকার নিয়ে কম্বল এবং প্রয়োজনীয় খাদ্যসামগ্রী বিতরণ করেছে বিএনআইএফ-এর ত্রাণ ও দুর্যোগ ব্যবস্থাপনা উইং।</p>
+            <div class="activity-footer">
+                <span class="location">📍 কুড়িগ্রাম ও পঞ্চগড়</span>
+                <span class="category-badge">মানবিক সহায়তা</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © ২০২৬ বাংলাদেশ ন্যাশনাল ইত্তিহাদ ফ্রন্ট (BNIF) | Ittihad Front Digital
+</footer>
+
+</body>
+</html>
